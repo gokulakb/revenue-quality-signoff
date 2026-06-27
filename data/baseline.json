@@ -1,0 +1,8 @@
+{
+  "model": "Before Monetization",
+  "precision": 91,
+  "recall": 88,
+  "false_positive_rate": 5,
+  "accuracy": 90,
+  "status": "PASS"
+}

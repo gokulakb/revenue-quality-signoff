@@ -1,0 +1,110 @@
+/* ================================
+   Enhanced Metrics Layout
+================================ */
+
+.metric-card h2 {
+  margin-bottom: 18px;
+  color: var(--text);
+}
+
+.metric-card p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 12px 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  font-size: 15px;
+}
+
+.metric-card p:last-child {
+  border-bottom: none;
+}
+
+.metric-card span {
+  font-weight: 700;
+  color: var(--accent);
+  font-size: 16px;
+}
+
+/* ================================
+   Chart
+================================ */
+
+.chart-card {
+  min-height: 420px;
+}
+
+.chart-card canvas {
+  max-height: 320px;
+}
+
+/* ================================
+   Quality Badge
+================================ */
+
+.badge-card h2 {
+  margin: 10px 0;
+  font-size: 28px;
+}
+
+.badge-card hr {
+  width: 100%;
+  border: none;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  margin: 18px 0;
+}
+
+.badge-card.pass {
+  border-left: 6px solid var(--accent-2);
+}
+
+.badge-card.fail {
+  border-left: 6px solid var(--danger);
+}
+
+/* ================================
+   Explanation
+================================ */
+
+.explanation-content p {
+  margin: 8px 0;
+}
+
+.explanation-content strong {
+  color: #ffffff;
+}
+
+/* ================================
+   Footer
+================================ */
+
+.footer {
+  margin-top: 35px;
+  text-align: center;
+  color: var(--muted);
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding-top: 18px;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+/* ================================
+   Responsive
+================================ */
+
+@media (max-width: 768px) {
+
+  .metric-card p {
+    font-size: 14px;
+  }
+
+  .badge-card h2 {
+    font-size: 22px;
+  }
+
+  .chart-card {
+    min-height: 350px;
+  }
+
+}

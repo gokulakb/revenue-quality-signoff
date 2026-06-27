@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revenue Quality Sign-off Dashboard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+    <div class="dashboard-shell">
+
+        <header class="hero">
+
+            <p class="eyebrow">Week 3 • Phase 2</p>
+
+            <h1>Revenue Quality Sign-off Dashboard</h1>
+
+            <p class="subtitle">
+                Monitoring matching quality before and after monetization to confirm
+                the matching experience remains unchanged.
+            </p>
+
+        </header>
+
+        <section class="cards-grid">
+
+            <article class="card metric-card">
+
+                <h2>Before Monetization</h2>
+
+                <p>
+                    <strong>Precision:</strong>
+                    <span id="before-precision">--</span>
+                </p>
+
+                <p>
+                    <strong>Recall:</strong>
+                    <span id="before-recall">--</span>
+                </p>
+
+                <p>
+                    <strong>Accuracy:</strong>
+                    <span id="before-accuracy">--</span>
+                </p>
+
+                <p>
+                    <strong>False Positive Rate:</strong>
+                    <span id="before-fpr">--</span>
+                </p>
+
+            </article>
+
+            <article class="card metric-card">
+
+                <h2>After Monetization</h2>
+
+                <p>
+                    <strong>Precision:</strong>
+                    <span id="after-precision">--</span>
+                </p>
+
+                <p>
+                    <strong>Recall:</strong>
+                    <span id="after-recall">--</span>
+                </p>
+
+                <p>
+                    <strong>Accuracy:</strong>
+                    <span id="after-accuracy">--</span>
+                </p>
+
+                <p>
+                    <strong>False Positive Rate:</strong>
+                    <span id="after-fpr">--</span>
+                </p>
+
+            </article>
+
+        </section>
+
+        <section class="card chart-card">
+
+            <div class="section-heading">
+
+                <h2>Quality Comparison</h2>
+
+                <p>
+                    Precision, Recall, Accuracy and False Positive Rate
+                </p>
+
+            </div>
+
+            <div style="height:350px">
+
+                <canvas id="qualityChart"></canvas>
+
+            </div>
+
+        </section>
+
+        <section class="cards-grid lower-grid">
+
+            <article class="card badge-card" id="signoffBadge">
+
+                <h3>Loading Quality Sign-off...</h3>
+
+            </article>
+
+            <article class="card explanation-card">
+
+                <div class="section-heading">
+
+                    <h2>Match Explanation</h2>
+
+                    <p>Plain-English explanation</p>
+
+                </div>
+
+                <div id="explanationContent">
+
+                    Loading...
+
+                </div>
+
+            </article>
+
+        </section>
+
+        <footer class="footer">
+
+            <p>
+                Revenue Quality Sign-off Dashboard
+            </p>
+
+            <p>
+                Week 3 • Phase 2
+            </p>
+
+            <p>
+                Node.js • Express • SQLite
+            </p>
+
+        </footer>
+
+    </div>
+
+    <script src="/app.js"></script>
+
+</body>
+
+</html>

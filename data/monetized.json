@@ -1,0 +1,7 @@
+{
+    "model":"After Monetization",
+    "precision":90,
+    "recall":88,
+    "accuracy":90,
+    "false_positive_rate":5
+}
